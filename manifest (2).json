@@ -1,0 +1,26 @@
+{
+  "background_color": "#ffffff",
+  "dir": "auto",
+  "display": "standalone",
+  "name": "9nvoice",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "9bills",
+  "start_url": "https://www.instagram.com/soban_naz9r",
+  "theme_color": "#ffffff",
+  "id": "9nvoice",
+  "lang": "en",
+  "iarc_rating_id": "16",
+  "prefer_related_applications": false,
+  "categories": [
+    "business",
+    "fitness",
+    "food",
+    "health",
+    "health &amp; fitness",
+    "medical",
+    "productivity",
+    "shopping",
+    "utilities"
+  ]
+}
