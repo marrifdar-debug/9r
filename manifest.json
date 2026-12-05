@@ -1,26 +1,29 @@
+
 {
-  "background_color": "#ffffff",
-  "dir": "auto",
+  "id": "/9r/",
+  "name": "9Bills",
+  "short_name": "9Bills",
+  "description": "Digital Bill Book and Account Management",
+  "start_url": "/9r/",
+  "scope": "/9r/",
   "display": "standalone",
-  "name": "9nvoice",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "9bills",
-  "start_url": "https://www.instagram.com/soban_naz9r",
-  "theme_color": "#ffffff",
-  "id": "9nvoice",
+  "orientation": "portrait",
+  "background_color": "#ffffff",
+  "theme_color": "#1b5e20",
   "lang": "en",
-  "iarc_rating_id": "16",
-  "prefer_related_applications": false,
-  "categories": [
-    "business",
-    "fitness",
-    "food",
-    "health",
-    "health &amp; fitness",
-    "medical",
-    "productivity",
-    "shopping",
-    "utilities"
+  "dir": "ltr",
+  "icons": [
+    {
+      "src": "/9r/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/9r/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
