@@ -278,5 +278,15 @@ td.sl{width:36px;text-align:center}
   load();fill(null);render();
 })();
 </script>
+  <script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(
+      '/9r/service-worker.js',
+      { scope: '/9r/' }
+    );
+  });
+}
+  </script>
 </body>
 </html>
